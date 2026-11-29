@@ -106,7 +106,7 @@ Open your Supabase project's **SQL Editor**, paste the contents of `supabase/sch
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+
 
 ### 6. Production Build (Optional)
 ```powershell
