@@ -114,3 +114,13 @@ npm run build
 $env:NODE_ENV="production"
 npm start
 ```
+
+---
+
+## Git Workflow & Version Control
+
+TaskFlow follows standard feature branch workflow:
+- `main`: Production-ready branch.
+- `feature/*`: Dedicated branches for new features and enhancements.
+- Code changes are reviewed and merged into `main` after verification.
+

@@ -1,3 +1,4 @@
+// TaskFlow Application - Enhanced Productivity & Workflow Management
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { AlertCircle, Menu, Plus, RefreshCw } from 'lucide-react';
