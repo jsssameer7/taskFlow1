@@ -12,6 +12,7 @@ TaskFlow is a full-stack productivity and task management web application built 
 - **Completed Tasks Archive**: Dedicated view to review finished tasks, restore any task back to pending, or bulk-clear completed items.
 - **Light & Dark Themes**: Instant theme switching persisted in browser storage.
 - **Profile & Task Defaults**: Configure display name, email, role, default priority, and default category in Settings.
+- **Task Alert Notifications & Timing**: Built-in notification center, configurable reminder timings, browser notifications, and alert sound support.
 - **Toast Notifications & Loading States**: Non-intrusive success/error feedback and skeleton loading states across all operations.
 
 ---
@@ -118,6 +119,8 @@ npm start
 ---
 
 ## Git Workflow & Version Control
+
+Repository: [https://github.com/jsssameer7/taskFlow1](https://github.com/jsssameer7/taskFlow1)
 
 TaskFlow follows standard feature branch workflow:
 - `main`: Production-ready branch.
